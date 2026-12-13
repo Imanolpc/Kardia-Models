@@ -1,0 +1,29 @@
+[
+  {
+    "id": "qwen-3.5-0.8b-litertlm",
+    "name": "Qwen 3.5 0.8B (Recomendado · Rápido)",
+    "description": "Verificado en local (464 MB). Carga instantánea, respuestas rápidas en español y gran equilibrio memoria/calidad.",
+    "filename": "Qwen3.5-0.8B_mixed48_h1024.litertlm",
+    "downloadUrl": "https://github.com/Imanolpc/Kardia-Models/releases/download/v1.0-models/Qwen3.5-0.8B_mixed48_h1024.litertlm",
+    "sizeBytes": 486539264,
+    "recommendedRamMb": 3072
+  },
+  {
+    "id": "lfm-2.5-1.2b-it-litertlm",
+    "name": "LFM 2.5 1.2B IT (Respuestas Ultra Concisas)",
+    "description": "Verificado en local (702 MB). Arquitectura híbrida Liquid AI: respuestas muy breves (2-3 palabras), alta precisión en español y baja latencia.",
+    "filename": "LFM2.5-1.2B-Instruct_int4.litertlm",
+    "downloadUrl": "https://github.com/Imanolpc/Kardia-Models/releases/download/v1.0-models/LFM2.5-1.2B-Instruct_int4.litertlm",
+    "sizeBytes": 736015744,
+    "recommendedRamMb": 3072
+  },
+  {
+    "id": "qwen-3-1.7b-litertlm",
+    "name": "Qwen 3 1.7B (Máxima Precisión)",
+    "description": "Verificado en local (932 MB). Cuantización dinámica 4-bit para apuntes densos de oposiciones, medicina o derecho (4GB+ RAM).",
+    "filename": "Qwen3-1.7B_dynamic_wi4b32_afp32.litertlm",
+    "downloadUrl": "https://github.com/Imanolpc/Kardia-Models/releases/download/v1.0-models/Qwen3-1.7B_dynamic_wi4b32_afp32.litertlm",
+    "sizeBytes": 977184032,
+    "recommendedRamMb": 4096
+  }
+]

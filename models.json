@@ -25,5 +25,14 @@
     "downloadUrl": "https://github.com/Imanolpc/Kardia-Models/releases/download/v1.0-models/Qwen3-1.7B_dynamic_wi4b32_afp32.litertlm",
     "sizeBytes": 977184032,
     "recommendedRamMb": 4096
+  },
+  {
+    "id": "gemma-4-e2b-it-litertlm",
+    "name": "Gemma 4 E2B (Avanzado · Solo Texto)",
+    "description": "Verificado en local (2.31 GB). Modelo oficial de Google en modo solo texto: máxima calidad de flashcards en español y gran fidelidad (6GB+ RAM).",
+    "filename": "gemma-4-E2B-it.litertlm",
+    "downloadUrl": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/main/gemma-4-E2B-it.litertlm",
+    "sizeBytes": 2481831936,
+    "recommendedRamMb": 6144
   }
 ]
